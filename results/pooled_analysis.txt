@@ -1,0 +1,24 @@
+NSCLC-Radiogenomics: 211 patients, 63 deaths
+Lung1: 422 patients, 373 deaths
+Features: CT 179, FMCIB 3948 (standardised within cohort)
+
+--- Cohort-stratified C-index, mean +/- s.d. over 15 folds (paired Wilcoxon vs equal late fusion) ---
+Clinical                 0.567 +/- 0.028   NSCLC-Radiogenomics 0.672   Lung1 0.556   p = 0.000
+CT radiomics             0.583 +/- 0.021   NSCLC-Radiogenomics 0.630   Lung1 0.581   p = 0.003
+FMCIB deep CT            0.576 +/- 0.027   NSCLC-Radiogenomics 0.583   Lung1 0.576   p = 0.000
+Late fusion (equal)      0.605 +/- 0.030   NSCLC-Radiogenomics 0.666   Lung1 0.598
+Reliability-weighted     0.602 +/- 0.029   NSCLC-Radiogenomics 0.664   Lung1 0.596   p = 0.330
+Cox stacking (learned)   0.598 +/- 0.031   NSCLC-Radiogenomics 0.663   Lung1 0.592   p = 0.000
+
+--- Pooled out-of-fold C (mean of 3 repeats), 95% bootstrap CI ---
+Clinical                 0.565 (0.548-0.583)
+CT radiomics             0.581 (0.564-0.599)
+FMCIB deep CT            0.574 (0.556-0.591)
+Late fusion (equal)      0.602 (0.586-0.619)
+Reliability-weighted     0.600 (0.583-0.618)
+Cox stacking (learned)   0.596 (0.581-0.614)
+Late fusion (equal) - Clinical: +0.037 (95% CI +0.022 to +0.052; p = 0.002)
+Cox stacking (learned) - Late fusion (equal): -0.006 (95% CI -0.010 to -0.002; p = 0.004)
+Reliability-weighted - Late fusion (equal): -0.002 (95% CI -0.005 to +0.000; p = 0.100)
+
+Learned stacking weights (mean +/- s.d. over folds): Clinical 0.21 +/- 0.03, CT radiomics 0.11 +/- 0.03, FMCIB deep CT 0.17 +/- 0.05

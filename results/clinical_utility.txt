@@ -1,0 +1,31 @@
+=== Clinical utility of the out-of-fold predictions (NSCLC-Radiogenomics, 5-fold x 3) ===
+
+--- OS: C-index, pooled out-of-fold, mean of 3 repeats, 95% bootstrap CI ---
+Multimodal late fusion   0.717 (95% CI 0.649-0.777)   vs clinical +0.033 (95% CI -0.020 to +0.087; bootstrap p=0.230)
+Clinical                 0.684 (95% CI 0.617-0.746)
+PET radiomics            0.695 (95% CI 0.606-0.780)
+CT radiomics             0.598 (95% CI 0.524-0.688)
+FMCIB (deep CT)          0.606 (95% CI 0.530-0.691)
+RNA-seq                  0.539 (95% CI 0.452-0.622)
+--- OS: high vs low risk (threshold = training-fold median) ---
+Multimodal late fusion   repeat 0: HR 4.87 (95% CI 2.69-8.84), log-rank p=8.5e-09, n high/low 104/107;  log-rank p over repeats: 8.5e-09, 1.9e-06, 3.7e-07
+Clinical                 repeat 0: HR 2.98 (95% CI 1.72-5.15), log-rank p=4.1e-05, n high/low 105/106;  log-rank p over repeats: 4.1e-05, 2e-05, 1.5e-05
+--- OS: time-dependent AUC (Uno IPCW), mean of 3 repeats ---
+Multimodal late fusion   1 y: 0.770  2 y: 0.771  3 y: 0.711
+Clinical                 1 y: 0.736  2 y: 0.751  3 y: 0.684
+PET radiomics            1 y: 0.664  2 y: 0.747  3 y: 0.738
+
+--- RFS: C-index, pooled out-of-fold, mean of 3 repeats, 95% bootstrap CI ---
+Multimodal late fusion   0.674 (95% CI 0.618-0.734)   vs clinical +0.042 (95% CI -0.006 to +0.088; bootstrap p=0.078)
+Clinical                 0.633 (95% CI 0.575-0.694)
+PET radiomics            0.648 (95% CI 0.574-0.714)
+CT radiomics             0.580 (95% CI 0.507-0.652)
+FMCIB (deep CT)          0.584 (95% CI 0.508-0.659)
+RNA-seq                  0.569 (95% CI 0.497-0.634)
+--- RFS: high vs low risk (threshold = training-fold median) ---
+Multimodal late fusion   repeat 0: HR 3.40 (95% CI 2.12-5.45), log-rank p=6.7e-08, n high/low 109/101;  log-rank p over repeats: 6.7e-08, 3.2e-06, 8.5e-06
+Clinical                 repeat 0: HR 2.33 (95% CI 1.49-3.65), log-rank p=0.00013, n high/low 106/104;  log-rank p over repeats: 0.00013, 0.0007, 2.1e-05
+--- RFS: time-dependent AUC (Uno IPCW), mean of 3 repeats ---
+Multimodal late fusion   1 y: 0.670  2 y: 0.716  3 y: 0.678
+Clinical                 1 y: 0.634  2 y: 0.676  3 y: 0.634
+PET radiomics            1 y: 0.642  2 y: 0.691  3 y: 0.686

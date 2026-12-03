@@ -1,0 +1,11 @@
+# Separate Python 3.9 environment for PyRadiomics (features/radiomics_uncertainty.py).
+# PyRadiomics has no wheels for newer Python versions on Windows.
+numpy<2
+pandas
+pyarrow
+scipy
+SimpleITK
+pywavelets
+pykwalify
+six
+pyradiomics

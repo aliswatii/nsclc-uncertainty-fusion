@@ -1,0 +1,16 @@
+# Main environment (Python 3.10-3.12): data download, preprocessing, models, statistics, figures
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+matplotlib
+SimpleITK
+pydicom
+pylibjpeg
+pylibjpeg-libjpeg
+idc-index
+truststore
+openpyxl
+xlrd
+torch>=2.1          # only needed for train.py (evidential UG-MRF) and fusion_benchmark.py (deep fusion)

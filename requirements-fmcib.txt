@@ -1,0 +1,7 @@
+# Separate Python 3.9 environment for the FMCIB foundation model (features/fmcib_features.py).
+# Install with:  pip install --prefer-binary --pre -r requirements-fmcib.txt
+# (upgrade pip and use "setuptools<70" first). The model weights (~740 MB) are downloaded on first use
+# and must not be committed to the repository.
+foundation-cancer-image-biomarker
+SimpleITK
+pyarrow

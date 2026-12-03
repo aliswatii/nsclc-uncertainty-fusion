@@ -1,0 +1,27 @@
+=== Supplementary analyses ===
+Most-selected features (folds out of OS+RFS):
+  ct     30  wavelet-LLH_gldm_LargeDependenceHighGrayLevelEmphasis
+  pet    28  wavelet-LLL_glszm_GrayLevelNonUniformity
+  pet    24  original_shape_Maximum3DDiameter
+  gene   24  UCHL1
+  ct     24  wavelet-LHH_gldm_LargeDependenceHighGrayLevelEmphasis
+  pet    22  wavelet-HLH_glszm_GrayLevelNonUniformity
+  ct     22  log-sigma-3-0-mm-3D_firstorder_TotalEnergy
+  gene   21  WARS2
+  pet    20  wavelet-HLH_glszm_ZoneEntropy
+  gene   19  ST3GAL5
+  gene   19  ATP13A4
+  gene   18  AGR3
+  deep   17  fmcib_2918
+  ct     17  wavelet-LLL_gldm_LargeDependenceHighGrayLevelEmphasis
+  pet    16  original_shape_Maximum2DDiameterRow
+  deep   11  fmcib_2680
+  deep   10  fmcib_2830
+  deep   10  fmcib_2908
+  ct      9  wavelet-HHH_glszm_SizeZoneNonUniformity
+  deep    8  fmcib_2521
+Calibration:
+  OS 2 y: mean |predicted - observed| over quintiles = 0.044; predicted [0.683, 0.798, 0.852, 0.885, 0.924] observed [0.614, 0.761, 0.871, 0.902, 1.0]
+  OS 3 y: mean |predicted - observed| over quintiles = 0.040; predicted [0.563, 0.711, 0.786, 0.836, 0.886] observed [0.58, 0.631, 0.82, 0.814, 0.931]
+  RFS 2 y: mean |predicted - observed| over quintiles = 0.043; predicted [0.51, 0.671, 0.754, 0.817, 0.87] observed [0.521, 0.551, 0.803, 0.822, 0.9]
+  RFS 3 y: mean |predicted - observed| over quintiles = 0.046; predicted [0.379, 0.559, 0.661, 0.745, 0.817] observed [0.409, 0.501, 0.652, 0.691, 0.898]

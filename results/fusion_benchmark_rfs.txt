@@ -1,0 +1,18 @@
+
+=== Fusion benchmark, endpoint RFS (C-index, mean ± sd over 15 folds) ===
+UG-EF (ours)           0.652 ± 0.052   vs late fusion -0.008 (p=0.303)
+ugef_no_patient_unc    0.661 ± 0.062   vs late fusion +0.000 (p=0.910)
+ugef_no_reliability    0.657 ± 0.045   vs late fusion -0.003 (p=0.561)
+late_fusion            0.661 ± 0.054
+stacking               0.612 ± 0.076   vs late fusion -0.049 (p=0.001)
+cross_attention        0.655 ± 0.057   vs late fusion -0.005 (p=0.826)
+tensor_fusion          0.587 ± 0.063   vs late fusion -0.073 (p=0.000)
+early_concat           0.614 ± 0.060   vs late fusion -0.046 (p=0.004)
+cox_clin               0.644 ± 0.063   vs late fusion -0.017 (p=0.064)
+expert_clin            0.644 ± 0.063   vs late fusion -0.017 (p=0.064)
+expert_ct              0.537 ± 0.061   vs late fusion -0.124 (p=0.000)
+expert_deep            0.581 ± 0.079   vs late fusion -0.079 (p=0.003)
+expert_gene            0.537 ± 0.071   vs late fusion -0.123 (p=0.000)
+expert_pet             0.669 ± 0.088   vs late fusion +0.009 (p=0.847)
+UG-EF selective prediction (C-index on most confident fraction): 1.0: 0.652, 0.9: 0.632, 0.8: 0.628, 0.7: 0.631, 0.6: 0.629, 0.5: 0.630
+learned modality reliability (|C-0.5| out-of-fold): {'clin': 0.129, 'ct': 0.065, 'pet': 0.178, 'gene': 0.159, 'deep': 0.153}

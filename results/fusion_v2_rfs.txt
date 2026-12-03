@@ -1,0 +1,17 @@
+
+=== Fusion v2, endpoint RFS, clinical set 'basic' (C-index over 15 folds; all methods share tuned experts) ===
+rel_gamma (ours)     0.662 ± 0.070   vs late_fusion_tuned -0.016 (p=0.048)
+rel_weighted         0.672 ± 0.062   vs late_fusion_tuned -0.006 (p=0.084)
+simplex_stack        0.669 ± 0.065   vs late_fusion_tuned -0.009 (p=0.397)
+late_fusion_tuned    0.678 ± 0.054
+late_fusion_orig     0.661 ± 0.054   vs late_fusion_tuned -0.018 (p=0.022)
+expert_clin          0.641 ± 0.061   vs late_fusion_tuned -0.037 (p=0.012)
+expert_ct            0.586 ± 0.069   vs late_fusion_tuned -0.093 (p=0.001)
+expert_deep          0.593 ± 0.077   vs late_fusion_tuned -0.085 (p=0.000)
+expert_gene          0.575 ± 0.090   vs late_fusion_tuned -0.103 (p=0.000)
+expert_pet           0.664 ± 0.104   vs late_fusion_tuned -0.014 (p=0.064)
+gamma chosen per fold: {2.0: 2, 4.0: 13}
+mean reliability rho: {'rho_clin': 0.129, 'rho_ct': 0.137, 'rho_pet': 0.209, 'rho_gene': 0.209, 'rho_deep': 0.203}
+mean simplex weights: {'w_clin': 0.09, 'w_ct': 0.065, 'w_pet': 0.262, 'w_gene': 0.361, 'w_deep': 0.222}
+tuned k (most common): {'ct': np.int64(5), 'pet': np.int64(5), 'gene': np.int64(10), 'deep': np.int64(5)}
+tuned l2 (most common): {'clin': np.float64(1.0), 'ct': np.float64(80.0), 'pet': np.float64(80.0), 'gene': np.float64(80.0), 'deep': np.float64(80.0)}
