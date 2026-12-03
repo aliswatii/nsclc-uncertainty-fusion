@@ -3,8 +3,8 @@ message: "If you use this code, please cite the accompanying article."
 title: "Evaluating uncertainty-guided fusion: robust radiomic and foundation-model features for lung cancer survival prediction"
 type: software
 authors:
-  - family-names: "[Surname]"
-    given-names: "[Given names]"
+  - family-names: "Ali"
+    given-names: "Haider"
 license: MIT
 date-released: 2026-12-03
-repository-code: "https://github.com/[username]/nsclc-uncertainty-fusion"
+repository-code: "https://github.com/aliswati/nsclc-uncertainty-fusion"
